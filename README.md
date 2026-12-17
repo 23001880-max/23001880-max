@@ -139,6 +139,24 @@ Implemented the **User Borrow History** feature.
   <tr>
     <td width="50%" valign="top">
 
+### [Keep Fighting And Earning — 2D Roguelike Game](https://github.com/Gumaisme2005/Keep-Fighting-And-Earning)
+
+A team-built 2D roguelike dungeon crawler with procedurally generated floors, multiple heroes, bosses, shops, and a combat replay system.
+
+**My Contributions:**
+
+- Designed two bosses: **Chimera Scorpion** (shifts between four forms, each with its own attacks) and **Orc Warlord** (war cry that summons soldiers)
+- Made floor bosses chosen by the run seed, reproducible for the same seed
+- Built cutscenes with a reusable dialogue bubble system and seed settings in the main menu
+- Added hero voice and sound effects
+- Wrote automated headless test suites that run in GitHub Actions CI
+
+**Tech Stack:**  
+`Godot 4` | `GDScript` | `GitHub Actions` | `Git`
+
+</td>
+<td width="50%" valign="top">
+
 ### Task Management System — In Progress
 
 A simple web-based system for managing tasks, deadlines, and work progress.  
