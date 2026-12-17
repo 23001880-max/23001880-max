@@ -239,6 +239,18 @@ This project is designed to practice CRUD operations, MVC architecture, database
 
 ---
 
+<h3 align="center">NLP & Deep Learning</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHOBERT-1E3A8A?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+</p>
+
+---
+
 <h3 align="center">RAG & System Architecture</h3>
 
 <p align="center">
@@ -257,6 +269,8 @@ This project is designed to practice CRUD operations, MVC architecture, database
   <img src="https://img.shields.io/badge/RAZOR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/GODOT%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
+  <img src="https://img.shields.io/badge/GDSCRIPT-355570?style=for-the-badge&logo=godotengine&logoColor=white" />
 </p>
 
 <p align="center">
@@ -273,6 +287,7 @@ This project is designed to practice CRUD operations, MVC architecture, database
 <p align="center">
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
@@ -287,4 +302,4 @@ This project is designed to practice CRUD operations, MVC architecture, database
 
 ---
 
-Open to IT internship opportunities, software development training programs, and technical collaborations.
+Open to internship opportunities in Data / AI / NLP and software development, training programs, and technical collaborations.
