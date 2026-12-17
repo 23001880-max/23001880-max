@@ -2,7 +2,7 @@
 
 # Hi, I am Phạm Dương Hoàng
 
-**Computer Science Student @ HUS-VNU | Computer Vision & Machine Learning Researcher**
+**Computer Science Student @ HUS-VNU | NLP & Machine Learning | Data Engineering**
 
 </div>
 
@@ -12,12 +12,14 @@
 
 Hello! I am a Computer and Information Sciences student at Hanoi University of Science - Vietnam National University (HUS-VNU).
 
-I am interested in software development, web application development, database systems, and system design. I am currently building a strong foundation in programming, object-oriented programming, data structures and algorithms, databases, operating systems, and web technologies.
+I am interested in natural language processing, machine learning, data engineering, and software development. I have worked on Vietnamese NLP research, data pipelines for an LLM-based translation system, and a team-built 2D game, while building a strong foundation in programming, object-oriented programming, data structures and algorithms, databases, operating systems, and web technologies.
 
 ---
 
 ## Current Focus
 
+- Researching **Vietnamese NLP**: temporal reasoning and event ordering with **PhoBERT** and LLMs
+- Building **data pipelines** for NLP datasets (crawling, cleaning, alignment, knowledge graphs)
 - Learning and practicing **Java, .NET, SQL, HTML, CSS, JavaScript**
 - Building web applications using **MVC architecture**
 - Improving knowledge of **Object-Oriented Programming and Data Structures**
