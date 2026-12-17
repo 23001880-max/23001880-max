@@ -45,7 +45,25 @@ I am interested in natural language processing, machine learning, data engineeri
   <tr>
     <td width="50%" valign="top">
 
-### Build Your AI Translator — SCI-Translate
+### [Temporal Event Ordering for Vietnamese](https://github.com/23001880-max/vietnamese-temporal-event-ordering)
+
+Student research project (team of 3, supervised by Dr. Hà Mỹ Linh): restoring the chronological order of events in Vietnamese biographies when the time expressions are partially or fully masked.
+
+**Main Work:**
+
+- Built an automated pipeline that crawls and filters Vietnamese Wikipedia biographies (Wikidata checks, sentence filtering)
+- Created the TEO-TM dataset: 57,798 events of 5,841 people
+- Fine-tuned **PhoBERT** as a pairwise ranker and recovered full timelines with **Borda Count**
+- Evaluated three settings (time kept, one year masked, all years masked) with Kendall Tau, Spearman, Exact Match
+- Reached **Kendall Tau 0.88 / Spearman 0.95**, outperforming zero-shot **DeepSeek-R1-Distill-Qwen-7B** and **Qwen2.5-14B** in all tested settings
+
+**Tech Stack:**  
+`Python` | `PyTorch` | `Transformers` | `PhoBERT` | `underthesea` | `Pandas` | `Kaggle GPU`
+
+</td>
+<td width="50%" valign="top">
+
+### [Build Your AI Translator — SCI-Translate](https://github.com/duyanhtr130905/sci-translate)
 
 A specialized English–Vietnamese scientific document translation system.  
 The project applies Machine Translation, RAG, Translation Memory, and Knowledge Graph to improve terminology consistency and translation quality for scientific documents.
@@ -68,9 +86,12 @@ Data Engineer — responsible for building the data pipeline and preparing bilin
 `Python` | `Scrapy` | `Pandas` | `SQLAlchemy` | `PostgreSQL` | `Neo4j` | `FastAPI` | `RAG` | `Docker`
 
 </td>
-<td width="50%" valign="top">
+  </tr>
 
-### YouTube Channel Revenue Prediction
+  <tr>
+    <td width="50%" valign="top">
+
+### [YouTube Channel Revenue Prediction](https://github.com/23001880-max/machine-learning-project)
 
 A machine learning project that predicts YouTube channel revenue using channel performance metrics such as views, likes, comments, subscribers, watch time, and published videos.
 
@@ -91,10 +112,7 @@ Machine Learning Developer
 `Python` | `Pandas` | `NumPy` | `scikit-learn` | `Matplotlib` | `Seaborn` | `Linear Regression` | `LDA` | `K-Means`
 
 </td>
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
 ### Library Management System
 
@@ -116,7 +134,10 @@ Implemented the **User Borrow History** feature.
 `Vue.js 3` | `Vite` | `Axios` | `PHP` | `MySQL` | `REST API`
 
 </td>
-<td width="50%" valign="top">
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
 
 ### Task Management System — In Progress
 
