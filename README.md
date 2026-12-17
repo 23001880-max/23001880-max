@@ -297,7 +297,7 @@ This project is designed to practice CRUD operations, MVC architecture, database
 
 ## Connect With Me
 
-**Email:** 23001880@hus.edu.vn  
+**Email:** hoangpham14111977@gmail.com  
 **LinkedIn:** https://www.linkedin.com/in/pdh153  
 
 ---
